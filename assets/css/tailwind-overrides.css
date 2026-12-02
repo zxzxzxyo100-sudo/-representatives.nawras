@@ -1,0 +1,3 @@
+/* طبقة خفيفة فوق Tailwind — للجداول والرسوم فقط */
+#sync-status.ok { color: #16a34a; }
+#sync-status.err { color: #dc2626; }
